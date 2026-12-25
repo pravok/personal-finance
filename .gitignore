@@ -1,0 +1,21 @@
+# ── Personal financial data (never commit) ──
+data.json
+loans.json
+paid_status.json
+*.xlsx
+*.xls
+*.csv
+*.bak
+*.backup
+
+# ── Python ──
+__pycache__/
+*.py[oc]
+.venv/
+venv/
+.env
+
+# ── OS / editor ──
+.DS_Store
+.idea/
+.vscode/
